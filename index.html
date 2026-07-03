@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jozabad — EPK inmersivo · DJ / LJ" />
+    <title>Jozabad — EPK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="load-error" class="load-error" hidden>
+      Abre con servidor local: <code>python3 -m http.server 5500</code>
+    </div>
+
+    <div class="journey" id="journey">
+      <div class="viewport">
+        <canvas id="canvas" aria-label="Escena 3D inmersiva"></canvas>
+
+        <div class="ui">
+          <div class="chapter chapter--intro" data-chapter="0">
+            <h1 class="title" aria-label="Jozabad">
+              <span>J</span><span>O</span><span>Z</span><span>A</span><span>B</span><span>A</span><span>D</span>
+            </h1>
+            <p class="subtitle">DJ · LJ · Visual Artist</p>
+          </div>
+
+          <article class="chapter chapter--bio" data-chapter="1">
+            <p class="chapter__label">01 — Trayectoria</p>
+            <p class="chapter__text">
+              Con cuatro años en los clubes más reconocidos, <strong>Jozabad</strong>
+              ha redefinido el DJ set como una experiencia audiovisual absoluta.
+              Curador de música electrónica con una habilidad única para leer la
+              psicología de la pista.
+            </p>
+          </article>
+
+          <article class="chapter chapter--bio" data-chapter="2">
+            <p class="chapter__label">02 — Oído · Feeling</p>
+            <p class="chapter__text">
+              Formación pianística. Un oído ultra desarrollado para descifrar tonos,
+              armonías y la energía exacta de cada track. Más que géneros fijos —
+              toca con el <em>feeling</em> del momento.
+            </p>
+            <div class="chapter__genres">
+              <span>Deep</span>
+              <span>Tech House</span>
+              <span>Indie Dance</span>
+              <span>Techno</span>
+            </div>
+          </article>
+
+          <article class="chapter chapter--bio" data-chapter="3">
+            <p class="chapter__label">03 — Light Jockey</p>
+            <p class="chapter__text">
+              Experto en <strong>Madrix</strong> y <strong>Resolume Arena</strong>.
+              Traduce la vibración musical en luces y visuales milimétricos en vivo.
+            </p>
+          </article>
+
+          <article class="chapter chapter--bio" data-chapter="4">
+            <p class="chapter__label">04 — Vanguardia</p>
+            <p class="chapter__text">
+              Producción musical e Inteligencia Artificial para sincronizar sonido
+              con luz. Un artista que domina tanto el <strong>sonido</strong> como la
+              <strong>atmósfera</strong> del club.
+            </p>
+          </article>
+
+          <div class="chapter chapter--outro" data-chapter="5">
+            <p class="chapter__label">Booking</p>
+            <p class="chapter__text chapter__text--large">Disponible para tu próximo evento.</p>
+            <a href="mailto:booking@jozabad.com" class="chapter__cta">Contratar →</a>
+          </div>
+
+          <div class="scroll-prompt" id="scroll-prompt">
+            <span>Scroll to begin the journey</span>
+            <div class="scroll-prompt__line"></div>
+          </div>
+
+          <div class="progress-bar" aria-hidden="true">
+            <div class="progress-bar__fill" id="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
